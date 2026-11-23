@@ -172,10 +172,10 @@ DESCRIPTION:Rappel CESAG ONLINE demain soir : [25-26] MBA GP AUF — MBA GP AUF 
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:cesag-2526-w18-s2-2026-11-24-1800@cesagonline.com
+UID:cesag-2526-w18-s2-2026-11-25-1800@cesagonline.com
 DTSTAMP:20261123T083000Z
-DTSTART:20261124T180000Z
-DTEND:20261124T200000Z
+DTSTART:20261125T180000Z
+DTEND:20261125T200000Z
 SUMMARY:[25-26] MBA MSCH — MBA MSCH – E-GRH : e-recrutement\, e-formation\, e-communication (MBAGRH224)
 DESCRIPTION:Promotion : Master 2 / Promotion 2025–2026\nProgramme : Management Stratégique du Capital Humain (MBA MSCH)\nType : Cours\nEnseignant : M. JILDAS NOUMONZOUNDE\nHoraire : 18:00 - 20:00 GMT\nMoodle : https://formations.cesagonline.com/course/view.php?id=1273\nSalle BBB : https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18628
 LOCATION:https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18628
@@ -193,7 +193,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel CESAG ONLINE dans 2 heures : [25-26] MBA MSCH — MBA MSCH – E-GRH : e-recrutement, e-formation, e-communication (MBAGRH224)
 END:VALARM
 BEGIN:VALARM
-TRIGGER;VALUE=DATE-TIME:20261123T200000Z
+TRIGGER;VALUE=DATE-TIME:20261124T200000Z
 ACTION:DISPLAY
 DESCRIPTION:Rappel CESAG ONLINE demain soir : [25-26] MBA MSCH — MBA MSCH – E-GRH : e-recrutement, e-formation, e-communication (MBAGRH224)
 END:VALARM
