@@ -366,9 +366,9 @@ DTSTAMP:20261123T083000Z
 DTSTART:20261126T180000Z
 DTEND:20261126T200000Z
 SUMMARY:[25-26] MBA MSCH — MBA MSCH – Management de la formation
-DESCRIPTION:Promotion : Master 2 / Promotion 2025–2026\nProgramme : Management Stratégique du Capital Humain (MBA MSCH)\nType : Cours\nEnseignant : Non spécifié\nHoraire : 18:00 - 20:00 GMT
-LOCATION:
-URL:https://formations.cesagonline.com/
+DESCRIPTION:Promotion : Master 2 / Promotion 2025–2026\nProgramme : Management Stratégique du Capital Humain (MBA MSCH)\nType : Cours\nEnseignant : M. DESIRE TAHO\nHoraire : 18:00 - 20:00 GMT\nMoodle : https://formations.cesagonline.com/course/view.php?id=1261\nSalle BBB : https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18424
+LOCATION:https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18424
+URL:https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18424
 CATEGORIES:CESAG ONLINE,2025-2026,MBA MSCH,COURS
 STATUS:CONFIRMED
 BEGIN:VALARM
