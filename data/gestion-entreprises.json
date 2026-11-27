@@ -12,10 +12,10 @@
   "upcoming_week_label": "30 novembre → 6 décembre 2026",
   "upcoming_week_file_label": "30_novembre-06_decembre_2026",
   "upcoming_published_at": "2026-11-20T12:00:00Z",
-  "upcoming_week_message": "Organisation et stratégie est prévue mercredi, à confirmer, et samedi, à confirmer. La séance peut être déplacée entre lundi et vendredi. Examens de Gestion financière et d’Administration et Gestion des ressources humaines à prévoir la semaine du 8 décembre. La fin du parcours approche : courage, on s’accroche !",
+  "upcoming_week_message": "Organisation et stratégie est prévue mercredi, à confirmer, et samedi (confirmé). La séance peut être déplacée entre lundi et vendredi. Examens de Gestion financière et d’Administration et Gestion des ressources humaines à prévoir la semaine du 8 décembre. La fin du parcours approche : courage, on s’accroche !",
   "upcoming_sessions": [
     {"id":"w19-s1","date":"2026-12-02","title":"MBAAG231 – Organisation et stratégie","type":"Cours","teacher":"DR STEPHANE FRANCISCO","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1041","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616","notes":"Séance à confirmer ; la date peut être déplacée entre lundi et vendredi."},
-    {"id":"w19-s2","date":"2026-12-05","title":"MBAAG231 – Organisation et stratégie","type":"Cours","teacher":"DR STEPHANE FRANCISCO","start":"09:00","end":"12:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1041","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616","notes":"Séance à confirmer."}
+    {"id":"w19-s2","date":"2026-12-05","title":"MBAAG231 – Organisation et stratégie","type":"Cours","teacher":"DR STEPHANE FRANCISCO","start":"09:00","end":"12:00","status":"confirmed","moodle":"https://formations.cesagonline.com/course/view.php?id=1041","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616","notes":"Séance confirmée."}
   ],
   "information_blocks": [
     {
