@@ -9,15 +9,14 @@
   "published_at": "2026-11-23T08:00:00Z",
   "week_message": "Quatre séances au programme cette semaine, dont deux examens (lundi 23 et vendredi 27 novembre).",
   "sessions": [],
-  "upcoming_week_label": "23 novembre → 29 novembre 2026",
-  "upcoming_week_file_label": "23_novembre-29_novembre_2026",
+  "upcoming_week_label": "30 novembre → 6 décembre 2026",
+  "upcoming_week_file_label": "30_novembre-06_decembre_2026",
   "upcoming_published_at": "2026-11-23T08:00:00Z",
-  "upcoming_week_message": "Quatre séances au programme cette semaine, dont deux examens (lundi 23 et vendredi 27 novembre).",
+  "upcoming_week_message": "Trois séances sont prévues. Aucun examen cette semaine afin de laisser place à la séance supplémentaire de préparation et de traitement de cas.",
   "upcoming_sessions": [
-    {"id":"w18-s1","date":"2026-11-23","title":"MBA MSCH – Théorie des organisations (MBAGRH152)","type":"Examen","teacher":"M. Souleymane BOUSSO","start":"18:00","end":"20:00","status":"pending","duration":"60 min","moodle":"https://formations.cesagonline.com/course/view.php?id=1262","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=29063","teams":"https://teams.microsoft.com/meet/39522730137539?p=FFH9jv85x6Vg85qh4h"},
-    {"id":"w18-s2","date":"2026-11-25","title":"MBA MSCH – E-GRH : e-recrutement, e-formation, e-communication (MBAGRH224)","type":"Cours","teacher":"M. JILDAS NOUMONZOUNDE","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1273","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18628"},
-    {"id":"w18-s3","date":"2026-11-26","title":"MBA MSCH – Management de la formation (MBAGRH151)","type":"Cours","teacher":"M. DESIRE TAHO","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1261","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18424"},
-    {"id":"w18-s4","date":"2026-11-27","title":"MBA MSCH – Bilan social (MBAGRH143)","type":"Examen","teacher":"DR MAMADOU SANE","start":"18:00","end":"20:00","status":"pending","duration":"120 min","moodle":"https://formations.cesagonline.com/course/view.php?id=1260","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18407","teams":"https://teams.microsoft.com/meet/39522730137539?p=FFH9jv85x6Vg85qh4h"}
+    {"id":"w19-s1","date":"2026-12-01","title":"Recrutement et intégration (séance supplémentaire de traitement et finalisation de cas)","teacher":"MME FELICIENNE KOUESSI","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1264","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18475","notes":"Le module est terminé ; séance supplémentaire demandée pour traiter et finaliser les cas. Ne pas afficher comme un nouveau cours."},
+    {"id":"w19-s2","date":"2026-12-02","title":"MBA MSCH – Management de la formation (MBAGRH151)","type":"Cours","teacher":"M. DESIRE TAHO","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1261","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18424"},
+    {"id":"w19-s3","date":"2026-12-03","title":"MBA MSCH – E-GRH : e-recrutement, e-formation, e-communication (MBAGRH224)","type":"Cours","teacher":"M. JILDAS NOUMONZOUDE","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1273","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18628"}
   ],
   "information_blocks": [
     {
