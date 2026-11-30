@@ -15,7 +15,7 @@
   "upcoming_week_message": "Quatre séances sont prévues. Aucun examen cette semaine afin de laisser place à la séance supplémentaire de préparation et de traitement de cas.",
   "upcoming_sessions": [
     {"id":"w19-s1","date":"2026-12-01","title":"Recrutement et intégration (séance supplémentaire de traitement et finalisation de cas)","teacher":"MME FELICIENNE KOUESSI","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1264","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18475","notes":"Séance supplémentaire pour traiter et finaliser les cas du module."},
-    {"id":"w19-s4","date":"2026-12-02","title":"MBA MSCH – Management interculturel (MBAGRH223)","type":"Cours","teacher":"MME ICHOLA LANIBA","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1272","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=32549"},
+    {"id":"w19-s4","date":"2026-12-02","title":"MBA MSCH – Management interculturel (MBAGRH223)","type":"Cours","teacher":"MME ICHOLA LANIBA","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1272","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=32549","notes":"Séance dédiée à la présentation des exposés de groupe."},
     {"id":"w19-s2","date":"2026-12-04","title":"MBA MSCH – Management de la formation (MBAGRH151)","type":"Cours","teacher":"M. DESIRE TAHO","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1261","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18424"},
     {"id":"w19-s3","date":"2026-12-03","title":"MBA MSCH – E-GRH : e-recrutement, e-formation, e-communication (MBAGRH224)","type":"Cours","teacher":"M. JILDAS NOUMONZOUDE","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1273","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18628"}
   ],
@@ -27,9 +27,9 @@
       "tone": "alert"
     },
     {
-      "kicker": "Travail d’équipe — Mercredi 18/11",
-      "title": "Management interculturel — Exposés de groupe (Mme ICHOLA)",
-      "text": "Les thèmes d’exposés et consignes de travail en équipe pour la séance de cette semaine sont disponibles sur Moodle.",
+      "kicker": "Travail d’équipe — Mercredi 02/12",
+      "title": "Management interculturel — Exposés de groupe (Mme ICHOLA LANIBA)",
+      "text": "La séance du mercredi 2 décembre (18h00 - 20h00 GMT) est dédiée à la présentation des exposés de groupe. Les thèmes et les consignes de travail en équipe sont disponibles sur Moodle.",
       "link": "https://formations.cesagonline.com/mod/assign/view.php?id=32555",
       "link_label": "Voir les thèmes sur Moodle ↗"
     },
