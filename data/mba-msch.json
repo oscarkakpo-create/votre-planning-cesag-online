@@ -21,10 +21,9 @@
   ],
   "information_blocks": [
     {
-      "kicker": "Alerte évaluations",
-      "title": "Deux examens au programme cette semaine",
-      "text": "Deux examens sont programmés cette semaine : Théorie des organisations ce lundi 23 nov. et Bilan social ce vendredi 27 nov. (18h00 - 20h00 GMT).",
-      "tone": "alert"
+      "kicker": "Évaluations",
+      "title": "Pas d’évaluation au programme cette semaine",
+      "text": "Aucun examen n’est programmé du 30 novembre au 6 décembre 2026. La semaine est consacrée aux quatre séances de cours, dont la séance supplémentaire de traitement et de finalisation de cas du mardi 1er décembre et les exposés de groupe du mercredi 2 décembre."
     },
     {
       "kicker": "Travail d’équipe — Mercredi 02/12",
