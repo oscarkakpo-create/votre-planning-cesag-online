@@ -15,7 +15,7 @@
   "upcoming_week_message": "Pas d’examen de Méthodologie qualitative cette semaine. Le travail remis compte pour 60 % et l’évaluation de l’enseignement doit être complétée avant la communication des notes.",
   "upcoming_sessions": [
     {"id":"w19-s1","date":"2026-11-30","title":"Méthodologie de recherche quantitative","type":"Cours","teacher":"DR NASSIBOU BASSONGUI","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1004","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=30550"},
-    {"id":"w19-s2","date":"2026-12-01","title":"Capitalisation, gestion et dissémination des connaissances","type":"Cours","teacher":"M. JILDAS NOUMONZOUDE","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1008","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13992"},
+    {"id":"w19-s2","date":"2026-12-02","title":"Capitalisation, gestion et dissémination des connaissances","type":"Cours","teacher":"M. JILDAS NOUMONZOUDE","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1008","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13992"},
     {"id":"w19-s3","date":"2026-12-03","title":"Méthodologie de recherche quantitative","type":"Cours","teacher":"DR NASSIBOU BASSONGUI","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1004","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=30550"}
   ],
   "information_blocks": [
