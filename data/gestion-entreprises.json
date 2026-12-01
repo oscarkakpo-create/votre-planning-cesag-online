@@ -2,20 +2,39 @@
   "slug": "gestion-entreprises",
   "program_name": "MBA AG — Gestion des entreprises",
   "program_short": "MBA AG",
-  "week_label": "23 novembre → 29 novembre 2026",
-  "week_file_label": "23_novembre-29_novembre_2026",
-  "updated_label": "20 novembre 2026",
+  "week_label": "30 novembre → 6 décembre 2026",
+  "week_file_label": "30_novembre-06_decembre_2026",
+  "updated_label": "1er décembre 2026",
   "is_new": true,
-  "published_at": "2026-11-20T12:00:00Z",
-  "week_message": "Trois séances au programme cette semaine : Organisation et stratégie, Gestion financière et Administration & GRH.",
-  "sessions": [],
-  "upcoming_week_label": "30 novembre → 6 décembre 2026",
-  "upcoming_week_file_label": "30_novembre-06_decembre_2026",
-  "upcoming_published_at": "2026-11-20T12:00:00Z",
-  "upcoming_week_message": "Organisation et stratégie est prévue mercredi et samedi. La séance peut être déplacée entre lundi et vendredi. Examens de Gestion financière et d’Administration et Gestion des ressources humaines à prévoir la semaine du 8 décembre. La fin du parcours approche : courage, on s’accroche !",
-  "upcoming_sessions": [
-    {"id":"w19-s1","date":"2026-12-02","title":"MBAAG231 – Organisation et stratégie","type":"Cours","teacher":"DR STEPHANE FRANCISCO","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1041","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616","notes":"La date peut être déplacée entre lundi et vendredi."},
-    {"id":"w19-s2","date":"2026-12-05","title":"MBAAG231 – Organisation et stratégie","type":"Cours","teacher":"DR STEPHANE FRANCISCO","start":"09:00","end":"12:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1041","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616"}
+  "published_at": "2026-12-01T08:39:25Z",
+  "week_message": "Organisation et stratégie est prévue jeudi 3 décembre (date à confirmer) et samedi 5 décembre (confirmée). Deux examens sont à prévoir la semaine du 8 décembre : Gestion financière et Administration et Gestion des ressources humaines. La fin du parcours approche : courage, on s’accroche !",
+  "sessions": [
+    {
+      "id": "w19-s1",
+      "date": "2026-12-03",
+      "title": "MBAAG231 – Organisation et stratégie",
+      "type": "Cours",
+      "teacher": "DR STEPHANE FRANCISCO",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616",
+      "notes": "Séance déplacée du mercredi au jeudi ; date à confirmer."
+    },
+    {
+      "id": "w19-s2",
+      "date": "2026-12-05",
+      "title": "MBAAG231 – Organisation et stratégie",
+      "type": "Cours",
+      "teacher": "DR STEPHANE FRANCISCO",
+      "start": "09:00",
+      "end": "12:00",
+      "status": "confirmed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616",
+      "notes": "Séance confirmée."
+    }
   ],
   "information_blocks": [
     {
