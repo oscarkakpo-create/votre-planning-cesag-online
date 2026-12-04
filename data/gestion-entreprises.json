@@ -2,46 +2,53 @@
   "slug": "gestion-entreprises",
   "program_name": "MBA AG — Gestion des entreprises",
   "program_short": "MBA AG",
-  "week_label": "30 novembre → 6 décembre 2026",
-  "week_file_label": "30_novembre-06_decembre_2026",
-  "updated_label": "1er décembre 2026",
+  "week_label": "7 décembre → 13 décembre 2026",
+  "week_file_label": "07_decembre-13_decembre_2026",
+  "updated_label": "4 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-01T08:39:25Z",
-  "week_message": "Organisation et stratégie est prévue jeudi 3 décembre (date à confirmer) et samedi 5 décembre (confirmée). Deux examens sont à prévoir la semaine du 8 décembre : Gestion financière et Administration et Gestion des ressources humaines. La fin du parcours approche : courage, on s’accroche !",
+  "published_at": "2026-12-04T11:59:00Z",
+  "week_message": "Trois séances prévues cette semaine (dont l’examen de Gestion financière vendredi 11 décembre). Un examen d’Administration et Gestion des ressources humaines avec M. Akim Paraiso est prévu la semaine suivante.",
   "sessions": [
     {
-      "id": "w19-s1",
-      "date": "2026-12-03",
-      "title": "MBAAG231 – Organisation et stratégie",
-      "type": "Cours",
-      "teacher": "DR STEPHANE FRANCISCO",
-      "start": "18:00",
-      "end": "20:00",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616",
-      "notes": "Séance déplacée du mercredi au jeudi ; date à confirmer."
-    },
-    {
-      "id": "w19-s2",
-      "date": "2026-12-05",
-      "title": "MBAAG231 – Organisation et stratégie",
+      "id": "w20-s1",
+      "date": "2026-12-10",
+      "title": "MBAAG231 — Organisation et stratégie",
       "type": "Cours",
       "teacher": "DR STEPHANE FRANCISCO",
       "start": "09:00",
       "end": "12:00",
-      "status": "confirmed",
+      "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616",
-      "notes": "Séance confirmée."
+      "notes": "Une séance supplémentaire pourrait également être programmée entre lundi et mercredi ; la date sera communiquée ultérieurement."
+    },
+    {
+      "id": "w20-s2",
+      "date": "2026-12-11",
+      "title": "MBAAG233 — Gestion financière",
+      "type": "Examen",
+      "teacher": "M. MATY SENE",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1043",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14650",
+      "notes": "Examen de Gestion financière."
+    },
+    {
+      "id": "w20-s3",
+      "date": "2026-12-12",
+      "title": "MBAAG231 — Organisation et stratégie",
+      "type": "Cours",
+      "teacher": "DR STEPHANE FRANCISCO",
+      "start": "09:00",
+      "end": "12:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616"
     }
   ],
   "information_blocks": [
-    {
-      "kicker": "Point de la semaine",
-      "title": "Suivi des modules de spécialisation",
-      "text": "Pensez à vérifier vos travaux et quiz éventuels sur Moodle avant les séances synchrones de Gestion financière (lundi) et d’Administration et GRH (mardi et jeudi)."
-    },
     {
       "kicker": "Ressource académique",
       "title": "Travail de Fin de Formation (TFF)",
