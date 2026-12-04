@@ -7,7 +7,7 @@
   "updated_label": "4 décembre 2026",
   "is_new": true,
   "published_at": "2026-12-04T10:03:00Z",
-  "week_message": "Ces quatre séances doivent permettre de terminer le module Acteurs et systèmes de protection sociale avant le vendredi 11 décembre, car la semaine suivante sera consacrée à une période importante d’examens. Restez pleinement mobilisés jusqu’à la fin !",
+  "week_message": "Les séances de l’enseignant doivent être achevées au vendredi 11 décembre afin de libérer la semaine suivante pour les examens.",
   "sessions": [
     {
       "id": "w20-s1",
@@ -64,6 +64,11 @@
   "upcoming_week_message": "",
   "upcoming_sessions": [],
   "information_blocks": [
+    {
+      "kicker": "Note d’information",
+      "title": "Préparation des examens",
+      "text": "La semaine suivante sera consacrée à une période importante d’examens. Nous vous invitons à vous organiser et à rester mobilisés."
+    },
     {
       "kicker": "Ressource académique",
       "title": "Travail de Fin de Formation (TFF)",
