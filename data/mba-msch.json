@@ -2,35 +2,63 @@
   "slug": "mba-msch",
   "program_name": "Management Stratégique du Capital Humain",
   "program_short": "MBA MSCH",
-  "week_label": "23 novembre → 29 novembre 2026",
-  "week_file_label": "23_novembre-29_novembre_2026",
-  "updated_label": "23 novembre 2026",
+  "week_label": "7 décembre → 13 décembre 2026",
+  "week_file_label": "07_decembre-13_decembre_2026",
+  "updated_label": "4 décembre 2026",
   "is_new": true,
-  "published_at": "2026-11-23T08:00:00Z",
-  "week_message": "Quatre séances au programme cette semaine, dont deux examens (lundi 23 et vendredi 27 novembre).",
-  "sessions": [],
-  "upcoming_week_label": "30 novembre → 6 décembre 2026",
-  "upcoming_week_file_label": "30_novembre-06_decembre_2026",
-  "upcoming_published_at": "2026-11-23T08:00:00Z",
-  "upcoming_week_message": "Quatre séances sont prévues. Aucun examen cette semaine afin de laisser place à la séance supplémentaire de préparation et de traitement de cas.",
-  "upcoming_sessions": [
-    {"id":"w19-s1","date":"2026-12-01","title":"Recrutement et intégration (séance supplémentaire de traitement et finalisation de cas)","teacher":"MME FELICIENNE KOUESSI","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1264","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18475","notes":"Séance supplémentaire pour traiter et finaliser les cas du module."},
-    {"id":"w19-s4","date":"2026-12-02","title":"MBA MSCH – Management interculturel (MBAGRH223)","type":"Cours","teacher":"MME ICHOLA LANIBA","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1272","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=32549","notes":"Séance dédiée à la présentation des exposés de groupe."},
-    {"id":"w19-s2","date":"2026-12-04","title":"MBA MSCH – Management de la formation (MBAGRH151)","type":"Cours","teacher":"M. DESIRE TAHO","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1261","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18424"},
-    {"id":"w19-s3","date":"2026-12-03","title":"MBA MSCH – E-GRH : e-recrutement, e-formation, e-communication (MBAGRH224)","type":"Cours","teacher":"M. JILDAS NOUMONZOUDE","start":"18:00","end":"20:00","status":"pending","moodle":"https://formations.cesagonline.com/course/view.php?id=1273","room":"https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18628"}
-  ],
-  "information_blocks": [
+  "published_at": "2026-12-04T13:31:00Z",
+  "week_message": "Trois séances prévues cette semaine, dont l’examen de Recrutement et intégration mardi 8 décembre (surveillance Teams, webcam activée). L’examen d’Appréciation des performances du personnel reste à programmer.",
+  "sessions": [
     {
-      "kicker": "Évaluations",
-      "title": "Pas d’évaluation au programme cette semaine",
-      "text": "Aucun examen n’est programmé du 30 novembre au 6 décembre 2026. La semaine est consacrée aux quatre séances de cours, dont la séance supplémentaire de traitement et de finalisation de cas du mardi 1er décembre et les exposés de groupe du mercredi 2 décembre."
+      "id": "w20-s1",
+      "date": "2026-12-08",
+      "title": "MBA MSCH – Recrutement et intégration (MBAGRH153)",
+      "type": "Examen",
+      "teacher": "MME FELICIENNE KOUESSI",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "duration": "120 minutes",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1264",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18475",
+      "teams": "https://teams.microsoft.com/meet/39522730137539?p=FFH9jv85x6Vg85qh4h",
+      "notes": "Webcam activée."
     },
     {
-      "kicker": "Travail d’équipe — Mercredi 02/12",
-      "title": "Management interculturel — Exposés de groupe (Mme ICHOLA LANIBA)",
-      "text": "La séance du mercredi 2 décembre (18h00 - 20h00 GMT) est dédiée à la présentation des exposés de groupe. Les thèmes et les consignes de travail en équipe sont disponibles sur Moodle.",
-      "link": "https://formations.cesagonline.com/mod/assign/view.php?id=32555",
-      "link_label": "Voir les thèmes sur Moodle ↗"
+      "id": "w20-s2",
+      "date": "2026-12-09",
+      "title": "MBA MSCH – E-GRH : e-recrutement, e-formation, e-communication (MBAGRH224)",
+      "type": "Cours",
+      "teacher": "M. JILDAS NOUMONZOUDE",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1273",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18628"
+    },
+    {
+      "id": "w20-s3",
+      "date": "2026-12-10",
+      "title": "MBA MSCH – Management de la formation (MBAGRH151)",
+      "type": "Cours",
+      "teacher": "M. DESIRE TAHO",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1261",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=18424"
+    }
+  ],
+  "upcoming_week_label": "",
+  "upcoming_week_file_label": "",
+  "upcoming_published_at": "",
+  "upcoming_week_message": "",
+  "upcoming_sessions": [],
+  "information_blocks": [
+    {
+      "kicker": "Évaluation à venir",
+      "title": "Appréciation des performances du personnel",
+      "text": "L’examen d’Appréciation des performances du personnel reste à programmer. La date officielle sera communiquée ultérieurement."
     },
     {
       "kicker": "Ressource académique",
