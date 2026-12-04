@@ -6,8 +6,8 @@
   "week_file_label": "07_decembre-13_decembre_2026",
   "updated_label": "4 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T11:59:00Z",
-  "week_message": "Trois séances prévues cette semaine (dont l’examen de Gestion financière vendredi 11 décembre). Un examen d’Administration et Gestion des ressources humaines avec M. Akim Paraiso est prévu la semaine suivante.",
+  "published_at": "2026-12-04T13:10:00Z",
+  "week_message": "Trois séances sont prévues cette semaine (à confirmer), dont l’examen de Gestion financière vendredi 11 décembre. Une séance supplémentaire peut être ajoutée entre lundi et mercredi, et l’examen d’Administration–GRH est prévu la semaine suivante.",
   "sessions": [
     {
       "id": "w20-s1",
@@ -20,7 +20,7 @@
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616",
-      "notes": "Une séance supplémentaire pourrait également être programmée entre lundi et mercredi ; la date sera communiquée ultérieurement."
+      "notes": "À confirmer. Une séance supplémentaire peut être ajoutée entre lundi et mercredi."
     },
     {
       "id": "w20-s2",
@@ -33,7 +33,7 @@
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1043",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14650",
-      "notes": "Examen de Gestion financière."
+      "notes": "Examen de Gestion financière — À confirmer."
     },
     {
       "id": "w20-s3",
@@ -45,7 +45,8 @@
       "end": "12:00",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616"
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616",
+      "notes": "À confirmer."
     }
   ],
   "information_blocks": [
