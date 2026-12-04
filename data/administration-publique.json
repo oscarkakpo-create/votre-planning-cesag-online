@@ -6,8 +6,8 @@
   "week_file_label": "07_decembre-13_decembre_2026",
   "updated_label": "4 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T10:03:00Z",
-  "week_message": "Les séances de l’enseignant doivent être achevées au vendredi 11 décembre afin de libérer la semaine suivante pour les examens.",
+  "published_at": "2026-12-04T13:11:00Z",
+  "week_message": "Les quatre séances avec M. Abdou Fouta Diakhoumkpa sont à confirmer. Les séances de l’enseignant doivent être terminées le vendredi 11 décembre afin de libérer la semaine suivante pour les examens.",
   "sessions": [
     {
       "id": "w20-s1",
@@ -19,7 +19,8 @@
       "end": "20:00",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1046",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14701"
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14701",
+      "notes": "À confirmer."
     },
     {
       "id": "w20-s2",
@@ -31,7 +32,8 @@
       "end": "20:00",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1046",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14701"
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14701",
+      "notes": "À confirmer."
     },
     {
       "id": "w20-s3",
@@ -43,7 +45,8 @@
       "end": "20:00",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1046",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14701"
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14701",
+      "notes": "À confirmer."
     },
     {
       "id": "w20-s4",
@@ -55,7 +58,8 @@
       "end": "20:00",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1046",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14701"
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14701",
+      "notes": "À confirmer. Dernière séance du module avant la semaine d’examens."
     }
   ],
   "upcoming_week_label": "",
