@@ -7,12 +7,12 @@
   "updated_label": "4 décembre 2026",
   "is_new": true,
   "published_at": "2026-12-04T13:31:00Z",
-  "week_message": "Trois séances prévues cette semaine, dont l’examen de Recrutement et intégration mardi 8 décembre (surveillance Teams, webcam activée). L’examen d’Appréciation des performances du personnel reste à programmer.",
+  "week_message": "Trois séances prévues cette semaine, dont l’examen de Recrutement et intégration du personnel mardi 8 décembre (surveillance Teams, webcam activée). L’examen d’Appréciation des performances du personnel reste à programmer.",
   "sessions": [
     {
       "id": "w20-s1",
       "date": "2026-12-08",
-      "title": "MBA MSCH – Recrutement et intégration (MBAGRH153)",
+      "title": "MBA MSCH – Recrutement et intégration du personnel (MBAGRH153)",
       "type": "Examen",
       "teacher": "MME FELICIENNE KOUESSI",
       "start": "18:00",
