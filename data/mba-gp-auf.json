@@ -4,26 +4,14 @@
   "program_short": "MBA GP AUF",
   "week_label": "7 décembre → 13 décembre 2026",
   "week_file_label": "07_decembre-13_decembre_2026",
-  "updated_label": "4 décembre 2026",
+  "updated_label": "7 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T13:12:00Z",
-  "week_message": "Quatre séances prévues cette semaine. L’examen de Codes éthiques et déontologie est prévu la semaine suivante.",
+  "published_at": "2026-12-07T08:21:00Z",
+  "week_message": "Quatre séances prévues cette semaine (Logistique lundi 7 et Méthodologie de recherche qualitative mardi 8). L’examen de Codes éthiques et déontologie est prévu la semaine suivante.",
   "sessions": [
     {
       "id": "w20-s1",
       "date": "2026-12-07",
-      "title": "Méthodologie de recherche qualitative",
-      "type": "Cours",
-      "teacher": "DR BASSIROU DIA",
-      "start": "18:00",
-      "end": "20:00",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1364",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=21043"
-    },
-    {
-      "id": "w20-s2",
-      "date": "2026-12-08",
       "title": "Logistique et gestion des ressources matérielles",
       "type": "Cours",
       "teacher": "M. THEODORE YAPO",
@@ -32,6 +20,18 @@
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1359",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=20958"
+    },
+    {
+      "id": "w20-s2",
+      "date": "2026-12-08",
+      "title": "Méthodologie de recherche qualitative",
+      "type": "Cours",
+      "teacher": "DR BASSIROU DIA",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1364",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=21043"
     },
     {
       "id": "w20-s3",
