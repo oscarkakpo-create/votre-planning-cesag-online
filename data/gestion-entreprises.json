@@ -4,10 +4,10 @@
   "program_short": "MBA AG",
   "week_label": "7 décembre → 13 décembre 2026",
   "week_file_label": "07_decembre-13_decembre_2026",
-  "updated_label": "4 décembre 2026",
+  "updated_label": "10 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T13:10:00Z",
-  "week_message": "Trois séances sont prévues cette semaine (à confirmer), dont l’examen de Gestion financière vendredi 11 décembre. Une séance supplémentaire peut être ajoutée entre lundi et mercredi, et l’examen d’Administration–GRH est prévu la semaine suivante.",
+  "published_at": "2026-12-10T14:56:00Z",
+  "week_message": "Mise à jour du 10 décembre : le cours d’Organisation et stratégie de ce jeudi est délocalisé au vendredi 11 décembre (09h00–12h00 GMT). L’examen de Gestion financière avec M. Maty Sene est reporté à une date ultérieure. L’examen d’Administration–GRH est prévu la semaine suivante.",
   "sessions": [
     {
       "id": "w20-s1",
@@ -17,10 +17,27 @@
       "teacher": "DR STEPHANE FRANCISCO",
       "start": "09:00",
       "end": "12:00",
-      "status": "pending",
+      "status": "rescheduled",
+      "updated_at": "2026-12-10T14:56:00Z",
+      "moved_to": "w20-s1-r",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616",
-      "notes": "À confirmer. Une séance supplémentaire peut être ajoutée entre lundi et mercredi."
+      "notes": "Séance délocalisée au vendredi 11 décembre 2026 (09h00–12h00 GMT)."
+    },
+    {
+      "id": "w20-s1-r",
+      "date": "2026-12-11",
+      "title": "MBAAG231 — Organisation et stratégie",
+      "type": "Cours",
+      "teacher": "DR STEPHANE FRANCISCO",
+      "start": "09:00",
+      "end": "12:00",
+      "status": "pending",
+      "updated_at": "2026-12-10T14:56:00Z",
+      "moved_from": "w20-s1",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1041",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14616",
+      "notes": "Séance délocalisée du jeudi 10 au vendredi 11 décembre 2026 — À confirmer."
     },
     {
       "id": "w20-s2",
@@ -30,10 +47,11 @@
       "teacher": "M. MATY SENE",
       "start": "18:00",
       "end": "20:00",
-      "status": "pending",
+      "status": "rescheduled",
+      "updated_at": "2026-12-10T14:56:00Z",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1043",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14650",
-      "notes": "Examen de Gestion financière — À confirmer."
+      "notes": "Examen reporté à une date ultérieure."
     },
     {
       "id": "w20-s3",
