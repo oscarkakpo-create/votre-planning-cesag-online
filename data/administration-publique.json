@@ -6,8 +6,8 @@
   "week_file_label": "14_decembre-20_decembre_2026",
   "updated_label": "11 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-11T14:46:00Z",
-  "week_message": "Semaine d’examens : Finances de l’État et Finances locales (mardi 15 décembre) et Science administrative et droit administratif (vendredi 18 décembre). Restez mobilisés et consultez régulièrement Moodle pour les consignes.",
+  "published_at": "2026-12-11T15:37:00Z",
+  "week_message": "Félicitations pour l’achèvement de vos cours ! Place à la semaine d’examens : Finances de l’État et Finances locales (mardi 15 décembre) et Science administrative et droit administratif (vendredi 18 décembre). Surveillance Teams obligatoire.",
   "sessions": [
     {
       "id": "w21-s1",
@@ -21,7 +21,8 @@
       "duration": "120 min",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1048",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14735",
-      "notes": "À confirmer. Consultez l’espace Moodle pour les consignes d’examen."
+      "teams": "https://teams.microsoft.com/meet/3203538072884188?p=bsvyAWJfLZjy3gqELS",
+      "notes": "À confirmer. Surveillance Teams obligatoire ; consultez l’espace Moodle pour les consignes d’examen."
     },
     {
       "id": "w21-s2",
@@ -35,7 +36,8 @@
       "duration": "120 min",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1047",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14718",
-      "notes": "À confirmer. Consultez l’espace Moodle pour les consignes d’examen."
+      "teams": "https://teams.microsoft.com/meet/3203538072884188?p=bsvyAWJfLZjy3gqELS",
+      "notes": "À confirmer. Surveillance Teams obligatoire ; consultez l’espace Moodle pour les consignes d’examen."
     }
   ],
   "upcoming_week_label": "",
@@ -45,9 +47,9 @@
   "upcoming_sessions": [],
   "information_blocks": [
     {
-      "kicker": "Note d’information",
-      "title": "Préparation des examens",
-      "text": "La semaine suivante sera consacrée à une période importante d’examens. Nous vous invitons à vous organiser et à rester mobilisés."
+      "kicker": "Félicitations",
+      "title": "Fin des cours — Dernière ligne droite avant les examens",
+      "text": "Toutes nos félicitations pour l’achèvement de l’ensemble de vos cours ! Restez pleinement mobilisés pour vos examens et pensez à poursuivre votre Travail de Fin de Formation (TFF)."
     },
     {
       "kicker": "Ressource académique",
