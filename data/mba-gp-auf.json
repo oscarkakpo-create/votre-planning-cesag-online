@@ -6,12 +6,25 @@
   "week_file_label": "14_decembre-20_decembre_2026",
   "updated_label": "11 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-11T15:08:00Z",
-  "week_message": "Deux séances au programme cette semaine : l’examen de Codes éthiques et déontologie lundi 14 décembre et le cours d’Aspects juridiques et fiscaux des projets vendredi 18 décembre.",
+  "published_at": "2026-12-11T15:11:00Z",
+  "week_message": "Quatre séances au programme cette semaine : Logistique (lundi 14 et jeudi 17), l’examen de Codes éthiques et déontologie (mardi 15) et Aspects juridiques et fiscaux des projets (vendredi 18 décembre).",
   "sessions": [
     {
       "id": "w21-s1",
       "date": "2026-12-14",
+      "title": "Logistique et gestion des ressources matérielles",
+      "type": "Cours",
+      "teacher": "M. THEODORE YAPO",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1359",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=20958",
+      "notes": "À confirmer."
+    },
+    {
+      "id": "w21-s2",
+      "date": "2026-12-15",
       "title": "MBA GP AUF Codes éthiques et déontologie",
       "type": "Examen",
       "teacher": "M. JUDICAEL OLADIKPEKOUN",
@@ -24,7 +37,20 @@
       "notes": "À confirmer. Consultez l’espace Moodle pour les consignes d’examen."
     },
     {
-      "id": "w21-s2",
+      "id": "w21-s3",
+      "date": "2026-12-17",
+      "title": "Logistique et gestion des ressources matérielles",
+      "type": "Cours",
+      "teacher": "M. THEODORE YAPO",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1359",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=20958",
+      "notes": "À confirmer."
+    },
+    {
+      "id": "w21-s4",
       "date": "2026-12-18",
       "title": "Aspects juridiques et fiscaux des projets, programmes et portefeuille",
       "type": "Cours",
