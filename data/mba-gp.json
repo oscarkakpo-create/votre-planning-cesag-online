@@ -2,28 +2,16 @@
   "slug": "mba-gp",
   "program_name": "MBA Gestion de Projets",
   "program_short": "MBA GP",
-  "week_label": "7 décembre → 13 décembre 2026",
-  "week_file_label": "07_decembre-13_decembre_2026",
-  "updated_label": "4 décembre 2026",
+  "week_label": "14 décembre → 20 décembre 2026",
+  "week_file_label": "14_decembre-20_decembre_2026",
+  "updated_label": "11 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T13:12:00Z",
-  "week_message": "Quatre séances au programme cette semaine. Les prochaines dates du module Suivi et évaluation des projets, programmes et portefeuille sont prévues les 15, 19 et 22 décembre 2026.",
+  "published_at": "2026-12-11T15:02:00Z",
+  "week_message": "Trois séances au programme cette semaine : Suivi et évaluation (mardi 15 et vendredi 18 décembre) et Capitalisation, gestion et dissémination des connaissances (jeudi 17 décembre). Prochaines séances de Suivi-évaluation annoncées les 19 et 22 décembre 2026.",
   "sessions": [
     {
-      "id": "w20-s1",
-      "date": "2026-12-07",
-      "title": "Méthodologie quantitative",
-      "type": "Cours",
-      "teacher": "M. NASSIBOU BASSONGUI",
-      "start": "18:00",
-      "end": "20:00",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1004",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=30550"
-    },
-    {
-      "id": "w20-s2",
-      "date": "2026-12-08",
+      "id": "w21-s1",
+      "date": "2026-12-15",
       "title": "Suivi et évaluation des projets, programmes et portefeuille",
       "type": "Cours",
       "teacher": "M. KOBA BAMIDELE",
@@ -32,11 +20,11 @@
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1006",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13958",
-      "notes": "Prochaines dates du module Suivi-évaluation prévues les 15, 19 et 22 décembre 2026."
+      "notes": "À confirmer. Prochaines dates du module Suivi-évaluation prévues les 19 et 22 décembre 2026."
     },
     {
-      "id": "w20-s3",
-      "date": "2026-12-10",
+      "id": "w21-s2",
+      "date": "2026-12-17",
       "title": "Capitalisation, gestion et dissémination des connaissances",
       "type": "Cours",
       "teacher": "M. JILDAS NOUMONZOUDE",
@@ -44,11 +32,12 @@
       "end": "20:00",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1008",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13992"
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13992",
+      "notes": "À confirmer."
     },
     {
-      "id": "w20-s4",
-      "date": "2026-12-11",
+      "id": "w21-s3",
+      "date": "2026-12-18",
       "title": "Suivi et évaluation des projets, programmes et portefeuille",
       "type": "Cours",
       "teacher": "M. KOBA BAMIDELE",
@@ -57,7 +46,7 @@
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1006",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13958",
-      "notes": "Prochaines dates du module Suivi-évaluation prévues les 15, 19 et 22 décembre 2026."
+      "notes": "À confirmer. Prochaines dates du module Suivi-évaluation prévues les 19 et 22 décembre 2026."
     }
   ],
   "upcoming_week_label": "",
@@ -68,8 +57,8 @@
   "information_blocks": [
     {
       "kicker": "Note d’information",
-      "title": "Prochaines séances — Suivi-évaluation (15, 19 et 22 décembre)",
-      "text": "Après les séances des 8 et 11 décembre, la suite du module Suivi et évaluation des projets, programmes et portefeuille avec M. Koba Bamidele est annoncée pour les 15, 19 et 22 décembre 2026."
+      "title": "Prochaines séances — Suivi-évaluation (19 et 22 décembre)",
+      "text": "Après les séances des 15 et 18 décembre, la suite du module Suivi et évaluation des projets, programmes et portefeuille avec M. Koba Bamidele est annoncée pour les 19 et 22 décembre 2026."
     },
     {
       "kicker": "Ressource académique",
