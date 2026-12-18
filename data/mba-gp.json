@@ -4,10 +4,10 @@
   "program_short": "MBA GP",
   "week_label": "14 décembre → 20 décembre 2026",
   "week_file_label": "14_decembre-20_decembre_2026",
-  "updated_label": "11 décembre 2026",
+  "updated_label": "18 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-11T15:02:00Z",
-  "week_message": "Trois séances au programme cette semaine : Suivi et évaluation (mardi 15 et vendredi 18 décembre) et Capitalisation, gestion et dissémination des connaissances (jeudi 17 décembre). Prochaines séances de Suivi-évaluation annoncées les 19 et 22 décembre 2026.",
+  "published_at": "2026-12-18T13:01:00Z",
+  "week_message": "Trois séances au programme cette semaine : Suivi et évaluation (mardi 15 et vendredi 18 décembre) et Capitalisation, gestion et dissémination des connaissances (jeudi 17 décembre). Prochaine séance de Suivi-évaluation le samedi 19 décembre 2026 ; la séance du mardi 22 décembre avec M. Koba Bamidele est reportée à une date ultérieure.",
   "sessions": [
     {
       "id": "w21-s1",
@@ -20,7 +20,7 @@
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1006",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13958",
-      "notes": "À confirmer. Prochaines dates du module Suivi-évaluation prévues les 19 et 22 décembre 2026."
+      "notes": "À confirmer. Prochaine séance prévue le 19 décembre 2026 (la séance du 22 décembre est reportée)."
     },
     {
       "id": "w21-s2",
@@ -46,7 +46,7 @@
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1006",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13958",
-      "notes": "À confirmer. Prochaines dates du module Suivi-évaluation prévues les 19 et 22 décembre 2026."
+      "notes": "À confirmer. Prochaine séance prévue le 19 décembre 2026 (la séance du 22 décembre est reportée)."
     }
   ],
   "upcoming_week_label": "",
@@ -57,8 +57,8 @@
   "information_blocks": [
     {
       "kicker": "Note d’information",
-      "title": "Prochaines séances — Suivi-évaluation (19 et 22 décembre)",
-      "text": "Après les séances des 15 et 18 décembre, la suite du module Suivi et évaluation des projets, programmes et portefeuille avec M. Koba Bamidele est annoncée pour les 19 et 22 décembre 2026."
+      "title": "Suivi-évaluation — Séance du 22 décembre reportée",
+      "text": "Après les séances des 15 et 18 décembre, la prochaine séance de Suivi et évaluation des projets, programmes et portefeuille avec M. Koba Bamidele reste prévue le samedi 19 décembre 2026. La séance initialement envisagée le mardi 22 décembre est reportée à une date ultérieure."
     },
     {
       "kicker": "Ressource académique",
