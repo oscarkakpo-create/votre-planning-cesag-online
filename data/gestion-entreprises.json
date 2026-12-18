@@ -6,25 +6,9 @@
   "week_file_label": "21_decembre-27_decembre_2026",
   "updated_label": "18 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-18T14:48:00Z",
-  "week_message": "Examen de Gestion financière mardi 22 décembre (18h00–20h00 GMT, surveillance Teams obligatoire). Rappel important : le travail à rendre d’Organisation et stratégie est attendu pour le mardi 29 décembre 2026 — merci d’évaluer l’enseignement sur Moodle et d’éviter l’usage de l’IA pour ce travail.",
-  "sessions": [
-    {
-      "id": "w22-s1",
-      "date": "2026-12-22",
-      "title": "MBAAG233 — Gestion financière",
-      "type": "Examen",
-      "teacher": "M. MATY SENE",
-      "start": "18:00",
-      "end": "20:00",
-      "status": "pending",
-      "duration": "120 min",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1043",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14650",
-      "teams": "https://teams.microsoft.com/meet/343284878390610?p=HYUaW5buasltnqPfam",
-      "notes": "À confirmer. Surveillance Teams obligatoire ; consultez l’espace Moodle pour les consignes d’examen."
-    }
-  ],
+  "published_at": "2026-12-18T18:17:00Z",
+  "week_message": "Aucun examen ni cours cette semaine. Rappel important : le travail de groupe d’Organisation et stratégie est à remettre le mardi 29 décembre 2026 sur Moodle — merci d’évaluer l’enseignement et d’éviter l’usage de l’IA pour ce travail.",
+  "sessions": [],
   "information_blocks": [
     {
       "kicker": "Travail à rendre & Évaluation",

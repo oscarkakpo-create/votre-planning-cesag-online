@@ -6,8 +6,8 @@
   "week_file_label": "21_decembre-27_decembre_2026",
   "updated_label": "18 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-18T18:11:00Z",
-  "week_message": "Examen d’Acteurs et systèmes de protection sociale lundi 21 décembre (18h00–20h00 GMT, surveillance Teams obligatoire). Poursuivez votre Travail de Fin de Formation (TFF) et vos modules FutureLearn.",
+  "published_at": "2026-12-18T18:17:00Z",
+  "week_message": "Examen d’Acteurs et systèmes de protection sociale lundi 21 décembre (20h00–22h00 GMT, surveillance Teams obligatoire). Poursuivez votre Travail de Fin de Formation (TFF) et vos modules FutureLearn.",
   "sessions": [
     {
       "id": "w22-s1",
@@ -15,8 +15,8 @@
       "title": "Acteurs et systèmes de protection sociale",
       "type": "Examen",
       "teacher": "M. ABDOU FOUTA DIAKHOUMKPA",
-      "start": "18:00",
-      "end": "20:00",
+      "start": "20:00",
+      "end": "22:00",
       "status": "pending",
       "duration": "120 min",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1046",
