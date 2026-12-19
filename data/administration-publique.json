@@ -4,14 +4,14 @@
   "program_short": "MBA AG",
   "week_label": "21 décembre → 27 décembre 2026",
   "week_file_label": "21_decembre-27_decembre_2026",
-  "updated_label": "18 décembre 2026",
+  "updated_label": "19 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-18T18:17:00Z",
-  "week_message": "Examen d’Acteurs et systèmes de protection sociale lundi 21 décembre (20h00–22h00 GMT, surveillance Teams obligatoire). Poursuivez votre Travail de Fin de Formation (TFF) et vos modules FutureLearn.",
+  "published_at": "2026-12-19T11:05:00Z",
+  "week_message": "Correction importante : les dates des examens ont été ajustées. L’examen d’Acteurs et systèmes de protection sociale du MBA AG Administration publique aura lieu mercredi 23 décembre (20h00–22h00 GMT, surveillance Teams obligatoire), et non lundi 21 décembre. Merci de vous référer au planning actualisé.",
   "sessions": [
     {
       "id": "w22-s1",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "title": "Acteurs et systèmes de protection sociale",
       "type": "Examen",
       "teacher": "M. ABDOU FOUTA DIAKHOUMKPA",
