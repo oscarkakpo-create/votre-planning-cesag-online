@@ -2,16 +2,16 @@
   "slug": "mba-gp",
   "program_name": "MBA Gestion de Projets",
   "program_short": "MBA GP",
-  "week_label": "21 décembre → 27 décembre 2026",
-  "week_file_label": "21_decembre-27_decembre_2026",
-  "updated_label": "18 décembre 2026",
+  "week_label": "28 décembre 2026 → 3 janvier 2027",
+  "week_file_label": "28_decembre-3_janvier_2027",
+  "updated_label": "24 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-18T18:17:00Z",
-  "week_message": "Une séance au programme cette semaine : Capitalisation, gestion et dissémination des connaissances mardi 22 décembre (18h00–20h00 GMT). La séance de Suivi-évaluation initialement envisagée le 22 décembre avec M. Koba Bamidele est reportée à une date ultérieure.",
+  "published_at": "2026-12-24T16:51:16Z",
+  "week_message": "Une séance au programme cette semaine : Capitalisation, gestion et dissémination des connaissances mardi 29 décembre (18h00–20h00 GMT). Le test de positionnement et les quiz 1 à 3 de ce module ferment le même jour à 23h59. Le cours Transformation and Design Thinking ouvre le vendredi 1er janvier.",
   "sessions": [
     {
-      "id": "w22-s1",
-      "date": "2026-12-22",
+      "id": "w23-s1",
+      "date": "2026-12-29",
       "title": "Capitalisation, gestion et dissémination des connaissances",
       "type": "Cours",
       "teacher": "M. JILDAS NOUMONZOUDE",
@@ -32,7 +32,7 @@
     {
       "kicker": "Note d’information",
       "title": "Suivi-évaluation — Séance du 22 décembre reportée",
-      "text": "Après les séances des 15 et 18 décembre, la prochaine séance de Suivi et évaluation des projets, programmes et portefeuille avec M. Koba Bamidele reste prévue le samedi 19 décembre 2026. La séance initialement envisagée le mardi 22 décembre est reportée à une date ultérieure."
+      "text": "La séance de Suivi et évaluation des projets, programmes et portefeuille avec M. Koba Bamidele, initialement envisagée le mardi 22 décembre 2026, est reportée à une date ultérieure."
     },
     {
       "kicker": "Ressource académique",
