@@ -2,29 +2,13 @@
   "slug": "gestion-entreprises",
   "program_name": "MBA AG — Gestion des entreprises",
   "program_short": "MBA AG",
-  "week_label": "21 décembre → 27 décembre 2026",
-  "week_file_label": "21_decembre-27_decembre_2026",
-  "updated_label": "19 décembre 2026",
+  "week_label": "28 décembre 2026 → 3 janvier 2027",
+  "week_file_label": "28_decembre-3_janvier_2027",
+  "updated_label": "24 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-19T11:05:00Z",
-  "week_message": "Correction importante : les dates des examens ont été ajustées. L’examen de Gestion financière du MBA AG Gestion des entreprises aura lieu mardi 22 décembre (18h00–20h00 GMT, surveillance Teams obligatoire). Merci de vous référer au planning actualisé. Rappel : le travail de groupe d’Organisation et stratégie est à remettre le mardi 29 décembre 2026 sur Moodle (évaluer l’enseignement et éviter l’usage de l’IA).",
-  "sessions": [
-    {
-      "id": "w22-s1",
-      "date": "2026-12-22",
-      "title": "MBAAG233 — Gestion financière",
-      "type": "Examen",
-      "teacher": "M. MATY SENE",
-      "start": "18:00",
-      "end": "20:00",
-      "status": "pending",
-      "duration": "120 min",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1043",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=14650",
-      "teams": "https://teams.microsoft.com/meet/343284878390610?p=HYUaW5buasltnqPfam",
-      "notes": "À confirmer. Surveillance Teams obligatoire ; consultez l’espace Moodle pour les consignes d’examen."
-    }
-  ],
+  "published_at": "2026-12-24T16:53:05Z",
+  "week_message": "Rappel : le travail de groupe d’Organisation et stratégie est à remettre au plus tard le mardi 29 décembre 2026 à 23h59 sur Moodle. Merci de compléter l’évaluation de l’enseignement et d’éviter l’usage de l’IA.",
+  "sessions": [],
   "information_blocks": [
     {
       "kicker": "Travail à rendre & Évaluation",
