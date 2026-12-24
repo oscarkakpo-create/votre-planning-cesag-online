@@ -6,8 +6,8 @@
   "week_file_label": "28_decembre-3_janvier_2027",
   "updated_label": "24 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-24T16:44:03Z",
-  "week_message": "Deux séances au programme cette semaine : Méthodologie de recherche quantitative lundi 28 et mercredi 30 décembre (18h00–20h00 GMT).",
+  "published_at": "2026-12-24T16:51:16Z",
+  "week_message": "Deux séances au programme cette semaine : Méthodologie de recherche quantitative lundi 28 décembre et Intégration des risques transversaux mercredi 30 décembre (18h00–20h00 GMT).",
   "sessions": [
     {
       "id": "w23-s1",
@@ -24,14 +24,14 @@
     {
       "id": "w23-s2",
       "date": "2026-12-30",
-      "title": "Méthodologie de recherche quantitative",
+      "title": "Intégration des risques transversaux",
       "type": "Cours",
-      "teacher": "M. NASSIBOU BASSONGUI",
+      "teacher": "Dr MALICK BABAH-DAOUDA",
       "start": "18:00",
       "end": "20:00",
       "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1365",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=49491"
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=2150",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=49684"
     }
   ],
   "upcoming_week_label": "",
