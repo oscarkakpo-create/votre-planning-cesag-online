@@ -1,0 +1,112 @@
+{
+  "slug": "mba-gp",
+  "program_name": "MBA Gestion de Projets",
+  "program_short": "MBA GP",
+  "cohort": "Promotion 2026–2027",
+  "week_label": "28 décembre 2026 → 3 janvier 2027",
+  "week_file_label": "semaine_28_dec_03_janv_2027_mba_gp",
+  "updated_label": "24 décembre 2026",
+  "is_new": true,
+  "published_at": "2026-12-24T16:54:04Z",
+  "week_message": "Une séance prévue cette semaine : Enjeux et défis du développement lundi 28 décembre. Accès aux salles virtuelles depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
+  "information_blocks": [
+    {
+      "title": "📌 Focus de la semaine : Enjeux et défis du développement",
+      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Lundi 28/12 (18h00–20h30 GMT) : Enjeux et défis du développement avec Prof. Malick Sané.\n• Accès aux cours : rejoignez votre salle virtuelle depuis votre espace de cours Moodle.",
+      "link": "https://formations.cesagonline.com/",
+      "link_label": "Accéder à Moodle CESAG"
+    },
+    {
+      "title": "❄️✨ Ambiance de fin d’année — Belles fêtes à toutes et à tous !",
+      "text": "❄️ ❄️ ❄️ Toute l’équipe CESAG Online vous souhaite une excellente fin d’année, pleine de réussite et de sérénité ! Profitez de cette semaine plus calme pour finaliser vos quiz sur Moodle avant la reprise. ❄️ ❄️ ❄️"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "w14-s1",
+      "date": "2026-12-28",
+      "title": "Enjeux et défis du développement",
+      "type": "Cours",
+      "teacher": "Prof. Malick Sané",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1779",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=44379"
+    }
+  ],
+  "past_sessions": [
+    {
+      "week_label": "Semaine du 16 au 22 novembre 2026",
+      "id": "mbagp-2627-01-mercredi",
+      "date": "2026-11-18",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "Cours",
+      "title": "MBAGP 9.1.2 - Principes et enjeux de l'administration publique 26-27",
+      "teacher": "M. JEROME DANDJINOU",
+      "status": "rescheduled",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1778"
+    },
+    {
+      "week_label": "Semaine du 16 au 22 novembre 2026",
+      "id": "mbagp-2627-01-jeudi",
+      "date": "2026-11-19",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "Cours",
+      "title": "MBAGP 9.1.2 - Principes et enjeux de l'administration publique 26-27",
+      "teacher": "M. JEROME DANDJINOU",
+      "status": "completed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1778"
+    },
+    {
+      "week_label": "Semaine du 16 au 22 novembre 2026",
+      "id": "mbagp-2627-02-anglais",
+      "date": "2026-11-19",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "Cours",
+      "title": "MBAGP 10.6.1 - Anglais de spécialité 26-27",
+      "teacher": "M. IGNACE KPATAKPANI",
+      "status": "cancelled",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734"
+    },
+    {
+      "id": "mbagp-2627-w2-01",
+      "date": "2026-11-26",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "Cours",
+      "title": "MBAGP 10.6.1 - Anglais de spécialité 26-27",
+      "teacher": "M. IGNACE KPATAKPANI",
+      "status": "confirmed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
+      "room": "",
+      "notes": "Séance d'anglais de spécialité avec M. Ignace Kpatakpani. Pensez à vos lectures préalables, devoirs et quizz sur Moodle."
+    },
+    {
+      "id": "mbagp-2627-w2-02",
+      "date": "2026-11-27",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "Cours",
+      "title": "MBAGP 9.1.2 - Principes et enjeux de l'administration publique 26-27",
+      "teacher": "M. JEROME DANDJINOU",
+      "status": "confirmed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1778",
+      "room": "",
+      "notes": "Séance de Principes et enjeux de l'administration publique avec M. Jérôme Dandjinou. Assurez-vous de vérifier les supports et exercices sur Moodle."
+    }
+  ],
+  "upcoming_week_label": "",
+  "upcoming_week_file_label": "",
+  "upcoming_published_at": "",
+  "upcoming_week_message": "",
+  "upcoming_sessions": []
+}

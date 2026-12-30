@@ -1,5 +1,8 @@
 # Règles de mise à jour — Votre planning · CESAG ONLINE
 
+> **Site unique depuis le 30/12/2026.** Les deux promotions sont publiées ici : 2025-2026 dans `/data/`, 2026-2027 dans `/26-27/data/`.
+> Les pages d'accueil et de classe sont générées par `site.js` et `commun.css` : une mise à jour de planning ne touche que les JSON.
+
 ## Objectif du dépôt
 Ce dépôt contient un site FOAD déjà structuré et déjà designé.
 Les pages HTML sont les gabarits officiels du site.

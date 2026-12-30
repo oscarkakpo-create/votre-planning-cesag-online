@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CESAG ONLINE//Direction des Programmes Executive et Campus Numeriques//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-TIMEZONE:UTC
+X-WR-CALNAME:CESAG ONLINE - MBA AG (2026-2027)
+X-WR-CALDESC:Agenda de la semaine du 16 au 22 novembre 2026 · MBA Administration et Gestion · Direction des Programmes Executive et Campus Numériques
+COLOR:#F15B2E
+X-APPLE-CALENDAR-COLOR:#F15B2E
+X-OUTLOOK-COLOR:#F15B2E
+BEGIN:VEVENT
+UID:mba-ag-2026-11-17-1800-mbaag-2627-01@cesag-online.com
+DTSTAMP:20261118T121517Z
+DTSTART:20261117T180000Z
+DTEND:20261117T203000Z
+SUMMARY:COURS - MBAAG 9.3.1 - Comptabilité générale 26-27 (MBA AG)
+DESCRIPTION:Programme : MBA Administration et Gestion (Promotion 2026–2027)\nInstitution : CESAG ONLINE — Direction des Programmes Executive et Campus Numériques\nType : Cours\nEnseignant : DR MOUHAMADOU DIA\nDurée : 2h30\nMoodle : https://formations.cesagonline.com/course/view.php?id=1730\nConsignes : Effectuez vos lectures préalables et vos quiz d'auto-évaluation sur Moodle avant chaque séance.\nRemarque : Bonne rentrée ! Pensez à vos lectures préalables et quizz sur Moodle. Le planning global du module sera envoyé en semaine.
+LOCATION:https://formations.cesagonline.com/course/view.php?id=1730
+URL:https://formations.cesagonline.com/course/view.php?id=1730
+CATEGORIES:CESAG ONLINE,2026-2027,MBA
+COLOR:#1B7E44
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours dans 15 minutes : COURS - MBAAG 9.3.1 - Comptabilité générale 26-27 (MBA AG)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours dans 2 heures : COURS - MBAAG 9.3.1 - Comptabilité générale 26-27 (MBA AG)
+END:VALARM
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20261116T200000Z
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours demain à 18:00 GMT : COURS - MBAAG 9.3.1 - Comptabilité générale 26-27 (MBA AG)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mba-ag-2026-11-19-1800-mbaag-2627-02@cesag-online.com
+DTSTAMP:20261118T121517Z
+DTSTART:20261119T180000Z
+DTEND:20261119T203000Z
+SUMMARY:COURS - MBAAG 10.1.2 - Anglais des affaires 26-27 (MBA AG)
+DESCRIPTION:Programme : MBA Administration et Gestion (Promotion 2026–2027)\nInstitution : CESAG ONLINE — Direction des Programmes Executive et Campus Numériques\nType : Cours\nEnseignant : M. IGNACE KPATAKPANI\nDurée : 2h30\nMoodle : https://formations.cesagonline.com/course/view.php?id=1734\nConsignes : Effectuez vos lectures préalables et vos quiz d'auto-évaluation sur Moodle avant chaque séance.\nRemarque : Séance d'anglais maintenue pour MBA AG ce jeudi de 18h00 à 20h30 GMT.
+LOCATION:https://formations.cesagonline.com/course/view.php?id=1734
+URL:https://formations.cesagonline.com/course/view.php?id=1734
+CATEGORIES:CESAG ONLINE,2026-2027,MBA
+COLOR:#1B7E44
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours dans 15 minutes : COURS - MBAAG 10.1.2 - Anglais des affaires 26-27 (MBA AG)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours dans 2 heures : COURS - MBAAG 10.1.2 - Anglais des affaires 26-27 (MBA AG)
+END:VALARM
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20261118T200000Z
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours demain à 18:00 GMT : COURS - MBAAG 10.1.2 - Anglais des affaires 26-27 (MBA AG)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mba-ag-2026-11-20-1800-mbaag-2627-03@cesag-online.com
+DTSTAMP:20261118T121517Z
+DTSTART:20261120T180000Z
+DTEND:20261120T203000Z
+SUMMARY:COURS - MBAAG 9.1.1 - Droit des affaires 26-27 (MBA AG)
+DESCRIPTION:Programme : MBA Administration et Gestion (Promotion 2026–2027)\nInstitution : CESAG ONLINE — Direction des Programmes Executive et Campus Numériques\nType : Cours\nEnseignant : DR PIERRE EDOH GABIAM\nDurée : 2h30\nMoodle : https://formations.cesagonline.com/course/view.php?id=1719\nConsignes : Effectuez vos lectures préalables et vos quiz d'auto-évaluation sur Moodle avant chaque séance.\nRemarque : Pensez à vos lectures et quizz préparatoires sur Moodle. Le planning global du module sera envoyé en semaine.
+LOCATION:https://formations.cesagonline.com/course/view.php?id=1719
+URL:https://formations.cesagonline.com/course/view.php?id=1719
+CATEGORIES:CESAG ONLINE,2026-2027,MBA
+COLOR:#1B7E44
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours dans 15 minutes : COURS - MBAAG 9.1.1 - Droit des affaires 26-27 (MBA AG)
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours dans 2 heures : COURS - MBAAG 9.1.1 - Droit des affaires 26-27 (MBA AG)
+END:VALARM
+BEGIN:VALARM
+TRIGGER;VALUE=DATE-TIME:20261119T200000Z
+ACTION:DISPLAY
+DESCRIPTION:Rappel CESAG ONLINE - Cours demain à 18:00 GMT : COURS - MBAAG 9.1.1 - Droit des affaires 26-27 (MBA AG)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

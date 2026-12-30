@@ -1,0 +1,113 @@
+{
+  "slug": "mba-ag",
+  "program_name": "MBA Administration et Gestion",
+  "program_short": "MBA AG",
+  "cohort": "Promotion 2026–2027",
+  "week_label": "28 décembre 2026 → 3 janvier 2027",
+  "week_file_label": "semaine_28_dec_03_janv_2027_mba_ag",
+  "updated_label": "24 décembre 2026",
+  "is_new": true,
+  "published_at": "2026-12-24T16:54:04Z",
+  "week_message": "Une séance prévue cette semaine : Management interculturel mercredi 30 décembre (jumelée avec MBA MSCH 26–27). Accès aux salles virtuelles depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
+  "information_blocks": [
+    {
+      "title": "📌 Focus de la semaine : Management interculturel (jumelée avec MBA MSCH)",
+      "text": "Chers auditeurs de MBA AG,\n\n• Mercredi 30/12 (18h00–20h30 GMT) : Management interculturel avec Mme Ichola Laniba Issimatou (séance jumelée avec MBA MSCH 26–27).\n• Accès aux cours : rejoignez votre salle virtuelle depuis votre espace de cours Moodle.",
+      "link": "https://formations.cesagonline.com/",
+      "link_label": "Accéder à Moodle CESAG"
+    },
+    {
+      "title": "❄️✨ Ambiance de fin d’année — Belles fêtes à toutes et à tous !",
+      "text": "❄️ ❄️ ❄️ En cette période de fin d’année, toute l’équipe CESAG Online vous adresse ses meilleurs vœux de sérénité, de réussite académique et de très belles fêtes ! Profitez de cette semaine allégée pour consolider vos acquis et vos quiz sur Moodle. ❄️ ❄️ ❄️"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "w14-s1",
+      "date": "2026-12-30",
+      "title": "MBA AG – Management interculturel",
+      "type": "Cours",
+      "teacher": "Mme Ichola Laniba Issimatou",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1724",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=49589",
+      "notes": "Séance jumelée avec MBA MSCH 26–27."
+    }
+  ],
+  "past_sessions": [
+    {
+      "week_label": "Semaine du 16 au 22 novembre 2026",
+      "id": "mbaag-2627-01",
+      "date": "2026-11-17",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "Cours",
+      "title": "MBAAG 9.3.1 - Comptabilité générale 26-27",
+      "teacher": "DR MOUHAMADOU DIA",
+      "status": "completed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1730"
+    },
+    {
+      "week_label": "Semaine du 16 au 22 novembre 2026",
+      "id": "mbaag-2627-02",
+      "date": "2026-11-19",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "Cours",
+      "title": "MBAAG 10.1.2 - Anglais des affaires 26-27",
+      "teacher": "M. IGNACE KPATAKPANI",
+      "status": "completed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734"
+    },
+    {
+      "week_label": "Semaine du 16 au 22 novembre 2026",
+      "id": "mbaag-2627-03",
+      "date": "2026-11-20",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "Cours",
+      "title": "MBAAG 9.1.1 - Droit des affaires 26-27",
+      "teacher": "DR PIERRE EDOH GABIAM",
+      "status": "completed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1719"
+    },
+    {
+      "id": "mbaag-2627-w2-01",
+      "date": "2026-11-25",
+      "start": "18:00",
+      "end": "20:00",
+      "duration": "2h00",
+      "type": "Cours",
+      "title": "MBAAG 9.3.1 - Comptabilité générale 26-27",
+      "teacher": "DR MOUHAMADOU DIA",
+      "status": "confirmed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1730",
+      "room": "",
+      "notes": "Séance de Comptabilité générale de 18h00 à 20h00 GMT. Pensez à vos lectures préalables et exercices sur Moodle."
+    },
+    {
+      "id": "mbaag-2627-w2-02",
+      "date": "2026-11-27",
+      "start": "18:00",
+      "end": "20:30",
+      "duration": "2h30",
+      "type": "TPE",
+      "title": "MBAAG 10.1.2 - Anglais des affaires 26-27",
+      "teacher": "M. IGNACE KPATAKPANI",
+      "status": "confirmed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
+      "room": "",
+      "notes": "Séance sans la présence du prof : travail personnel de l'étudiant (TPE) pour avancer sur les travaux donnés par le prof."
+    }
+  ],
+  "upcoming_week_label": "",
+  "upcoming_week_file_label": "",
+  "upcoming_published_at": "",
+  "upcoming_week_message": "",
+  "upcoming_sessions": []
+}
