@@ -3,27 +3,35 @@
   "program_name": "MBA Management Stratégique du Capital Humain",
   "program_short": "MBA MSCH",
   "cohort": "Promotion 2026–2027",
-  "week_label": "28 décembre 2026 → 3 janvier 2027",
-  "week_file_label": "semaine_28_dec_03_janv_2027_mba_msch",
-  "updated_label": "24 décembre 2026",
+  "week_label": "4 → 9 janvier 2027",
+  "week_file_label": "semaine_04_09_janv_2027_mba-msch",
+  "updated_label": "30 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-24T16:54:04Z",
-  "week_message": "Une séance prévue cette semaine : Management interculturel mercredi 30 décembre (jumelée avec MBA AG 26–27). Accès aux salles virtuelles depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
+  "published_at": "2026-12-30T21:00:00Z",
+  "week_message": "Ce soir, mercredi 30 décembre : Management interculturel. 🎉 Bonne et heureuse année 2027 ! 3 séances cette semaine, à partir du lundi 4 janvier.",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Management interculturel (jumelée avec MBA AG)",
-      "text": "Chers auditeurs de MBA MSCH,\n\n• Mercredi 30/12 (18h00–20h30 GMT) : Management interculturel avec Mme Ichola Laniba Issimatou (séance jumelée avec MBA AG 26–27).\n• Accès aux cours : rejoignez votre salle virtuelle depuis votre espace de cours Moodle.",
-      "link": "https://formations.cesagonline.com/",
-      "link_label": "Accéder à la plateforme Moodle CESAG"
+      "title": "🎉✨ Bonne et heureuse année 2027 !",
+      "text": "En ce début d’année, toute l’équipe CESAG ONLINE vous présente ses meilleurs vœux : santé, bonheur et réussite, pour vous et pour vos proches. Que 2027 soit l’année de vos plus belles réalisations."
     },
     {
-      "title": "❄️✨ Ambiance de fin d’année — Belles fêtes à toutes et à tous !",
-      "text": "❄️ ❄️ ❄️ En cette fin d’année, toute l’équipe CESAG Online vous souhaite de joyeuses fêtes, beaucoup de réussite et une belle continuité dans votre parcours ! ❄️ ❄️ ❄️"
+      "title": "📌 Focus de la semaine",
+      "text": "• Lundi 4 janvier à 18h00 GMT : Droit de la sécurité sociale avec Dr Judikaël OLANIKPEKOUN\n• Mercredi 6 janvier à 18h00 GMT : Management interculturel avec Mme Ichola Laniba Issimatou\n• Vendredi 8 janvier à 18h00 GMT : Comptabilité analytique avec M. Durotimi SINIMBOU\n• Accès aux salles virtuelles depuis votre espace de cours Moodle.",
+      "link": "https://formations.cesagonline.com/",
+      "link_label": "Accéder à Moodle CESAG"
+    },
+    {
+      "title": "📝 Semaine d’examens en préparation",
+      "text": "Une semaine d’examens se prépare la semaine du 11 janvier. Préparez-vous dès maintenant ; le programme vous sera communiqué."
+    },
+    {
+      "title": "Quiz des cours terminés",
+      "text": "Finalisez les quiz de tous les cours déjà terminés. Les quiz, forums et devoirs sur Moodle sont obligatoires et comptent dans l’évaluation."
     }
   ],
   "sessions": [
     {
-      "id": "w14-s1",
+      "id": "ce-soir-w14-s1",
       "date": "2026-12-30",
       "title": "MBA MSCH – Management interculturel",
       "type": "Cours",
@@ -34,6 +42,43 @@
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1724",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=49589",
       "notes": "Séance jumelée avec MBA AG 26–27."
+    },
+    {
+      "id": "w24-s1",
+      "date": "2027-01-04",
+      "title": "Droit de la sécurité sociale",
+      "type": "Cours",
+      "teacher": "Dr Judikaël OLANIKPEKOUN",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1849",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=47166"
+    },
+    {
+      "id": "w24-s2",
+      "date": "2027-01-06",
+      "title": "Management interculturel",
+      "type": "Cours",
+      "teacher": "Mme Ichola Laniba Issimatou",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1724",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=49589",
+      "notes": "Séance commune avec le MBA AG."
+    },
+    {
+      "id": "w24-s3",
+      "date": "2027-01-08",
+      "title": "Comptabilité analytique",
+      "type": "Cours",
+      "teacher": "M. Durotimi SINIMBOU",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1840",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=49763"
     }
   ],
   "past_sessions": [

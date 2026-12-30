@@ -3,36 +3,69 @@
   "program_name": "MBA Gestion de Projets",
   "program_short": "MBA GP",
   "cohort": "Promotion 2026–2027",
-  "week_label": "28 décembre 2026 → 3 janvier 2027",
-  "week_file_label": "semaine_28_dec_03_janv_2027_mba_gp",
-  "updated_label": "24 décembre 2026",
+  "week_label": "4 → 9 janvier 2027",
+  "week_file_label": "semaine_04_09_janv_2027_mba-gp",
+  "updated_label": "30 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-24T16:54:04Z",
-  "week_message": "Une séance prévue cette semaine : Enjeux et défis du développement lundi 28 décembre. Accès aux salles virtuelles depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
+  "published_at": "2026-12-30T21:00:00Z",
+  "week_message": "🎉 Bonne et heureuse année 2027 ! 3 séances cette semaine, à partir du mardi 5 janvier.",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Enjeux et défis du développement",
-      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Lundi 28/12 (18h00–20h30 GMT) : Enjeux et défis du développement avec Prof. Malick Sané.\n• Accès aux cours : rejoignez votre salle virtuelle depuis votre espace de cours Moodle.",
+      "title": "🎉✨ Bonne et heureuse année 2027 !",
+      "text": "En ce début d’année, toute l’équipe CESAG ONLINE vous présente ses meilleurs vœux : santé, bonheur et réussite, pour vous et pour vos proches. Que 2027 soit l’année de vos plus belles réalisations."
+    },
+    {
+      "title": "📌 Focus de la semaine",
+      "text": "• Mardi 5 janvier à 18h00 GMT : Études de faisabilité de projet avec M. Ibrahima Mboulé FALL\n• Jeudi 7 janvier à 18h00 GMT : Enjeux et défis du développement avec Pr Malick SANE\n• Vendredi 8 janvier à 18h00 GMT : Anglais de spécialité avec M. Ignace KPATAKPANI (à confirmer)\n• Accès aux salles virtuelles depuis votre espace de cours Moodle.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     },
     {
-      "title": "❄️✨ Ambiance de fin d’année — Belles fêtes à toutes et à tous !",
-      "text": "❄️ ❄️ ❄️ Toute l’équipe CESAG Online vous souhaite une excellente fin d’année, pleine de réussite et de sérénité ! Profitez de cette semaine plus calme pour finaliser vos quiz sur Moodle avant la reprise. ❄️ ❄️ ❄️"
+      "title": "📝 Semaine d’examens en préparation",
+      "text": "Une semaine d’examens se prépare la semaine du 11 janvier. Préparez-vous dès maintenant ; le programme vous sera communiqué."
+    },
+    {
+      "title": "Quiz des cours terminés",
+      "text": "Finalisez les quiz de tous les cours déjà terminés. Les quiz, forums et devoirs sur Moodle sont obligatoires et comptent dans l’évaluation."
     }
   ],
   "sessions": [
     {
-      "id": "w14-s1",
-      "date": "2026-12-28",
+      "id": "w24-s1",
+      "date": "2027-01-05",
+      "title": "Études de faisabilité de projet",
+      "type": "Cours",
+      "teacher": "M. Ibrahima Mboulé FALL",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1781",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=44446"
+    },
+    {
+      "id": "w24-s2",
+      "date": "2027-01-07",
       "title": "Enjeux et défis du développement",
       "type": "Cours",
-      "teacher": "Prof. Malick Sané",
+      "teacher": "Pr Malick SANE",
       "start": "18:00",
       "end": "20:30",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1779",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=44379"
+    },
+    {
+      "id": "w24-s3",
+      "date": "2027-01-08",
+      "title": "Anglais de spécialité",
+      "type": "Cours",
+      "teacher": "M. Ignace KPATAKPANI",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=41965",
+      "notes": "Séance à confirmer."
     }
   ],
   "past_sessions": [

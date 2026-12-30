@@ -3,27 +3,35 @@
   "program_name": "MBA Administration et Gestion",
   "program_short": "MBA AG",
   "cohort": "Promotion 2026–2027",
-  "week_label": "28 décembre 2026 → 3 janvier 2027",
-  "week_file_label": "semaine_28_dec_03_janv_2027_mba_ag",
-  "updated_label": "24 décembre 2026",
+  "week_label": "4 → 9 janvier 2027",
+  "week_file_label": "semaine_04_09_janv_2027_mba-ag",
+  "updated_label": "30 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-24T16:54:04Z",
-  "week_message": "Une séance prévue cette semaine : Management interculturel mercredi 30 décembre (jumelée avec MBA MSCH 26–27). Accès aux salles virtuelles depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
+  "published_at": "2026-12-30T21:00:00Z",
+  "week_message": "Ce soir, mercredi 30 décembre : Management interculturel. 🎉 Bonne et heureuse année 2027 ! 3 séances cette semaine, à partir du lundi 4 janvier.",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Management interculturel (jumelée avec MBA MSCH)",
-      "text": "Chers auditeurs de MBA AG,\n\n• Mercredi 30/12 (18h00–20h30 GMT) : Management interculturel avec Mme Ichola Laniba Issimatou (séance jumelée avec MBA MSCH 26–27).\n• Accès aux cours : rejoignez votre salle virtuelle depuis votre espace de cours Moodle.",
+      "title": "🎉✨ Bonne et heureuse année 2027 !",
+      "text": "En ce début d’année, toute l’équipe CESAG ONLINE vous présente ses meilleurs vœux : santé, bonheur et réussite, pour vous et pour vos proches. Que 2027 soit l’année de vos plus belles réalisations."
+    },
+    {
+      "title": "📌 Focus de la semaine",
+      "text": "• Lundi 4 janvier à 18h00 GMT : Fiscalité avec M. Samson COFFI\n• Mercredi 6 janvier à 18h00 GMT : Management interculturel avec Mme Ichola Laniba Issimatou\n• Vendredi 8 janvier à 18h00 GMT : Anglais de spécialité avec M. Ignace KPATAKPANI (à confirmer)\n• Accès aux salles virtuelles depuis votre espace de cours Moodle.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     },
     {
-      "title": "❄️✨ Ambiance de fin d’année — Belles fêtes à toutes et à tous !",
-      "text": "❄️ ❄️ ❄️ En cette période de fin d’année, toute l’équipe CESAG Online vous adresse ses meilleurs vœux de sérénité, de réussite académique et de très belles fêtes ! Profitez de cette semaine allégée pour consolider vos acquis et vos quiz sur Moodle. ❄️ ❄️ ❄️"
+      "title": "📝 Semaine d’examens en préparation",
+      "text": "Une semaine d’examens se prépare la semaine du 11 janvier. Préparez-vous dès maintenant ; le programme vous sera communiqué."
+    },
+    {
+      "title": "Quiz des cours terminés",
+      "text": "Finalisez les quiz de tous les cours déjà terminés. Les quiz, forums et devoirs sur Moodle sont obligatoires et comptent dans l’évaluation."
     }
   ],
   "sessions": [
     {
-      "id": "w14-s1",
+      "id": "ce-soir-w14-s1",
       "date": "2026-12-30",
       "title": "MBA AG – Management interculturel",
       "type": "Cours",
@@ -34,6 +42,44 @@
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1724",
       "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=49589",
       "notes": "Séance jumelée avec MBA MSCH 26–27."
+    },
+    {
+      "id": "w24-s1",
+      "date": "2027-01-04",
+      "title": "Fiscalité",
+      "type": "Cours",
+      "teacher": "M. Samson COFFI",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1717",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=39788"
+    },
+    {
+      "id": "w24-s2",
+      "date": "2027-01-06",
+      "title": "Management interculturel",
+      "type": "Cours",
+      "teacher": "Mme Ichola Laniba Issimatou",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1724",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=49589",
+      "notes": "Séance commune avec le MBA MSCH."
+    },
+    {
+      "id": "w24-s3",
+      "date": "2027-01-08",
+      "title": "Anglais de spécialité",
+      "type": "Cours",
+      "teacher": "M. Ignace KPATAKPANI",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=41965",
+      "notes": "Séance à confirmer."
     }
   ],
   "past_sessions": [

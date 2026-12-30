@@ -92,7 +92,7 @@
       ["Calendrier", RACINE + "calendrier/"], ["Travaux de fin de formation", RACINE + "tff/"], ["Documents TFF", RACINE + "documents-tff/"],
       ["FutureLearn", RACINE + "futurelearn/"], ["Aide", RACINE + "aide/"]] : [])];
     document.title = `${promo.nom} — CESAG ONLINE`;
-    main.innerHTML = `<div class="bandeau"><h1>${promo.nom}</h1><p class="chapo">${new Date().getUTCHours() < 17 ? "Bonjour" : "Bonsoir"} 👋 Choisissez votre classe pour voir vos cours, vos examens et vos liens d’accès.</p></div>
+    main.innerHTML = `<div class="bandeau"><h1>${promo.nom}</h1><p class="chapo">${new Date().getUTCHours() < 17 ? "Bonjour" : "Bonsoir"} 👋 Choisissez votre classe pour voir vos cours, vos examens et vos liens d’accès.</p>${aujourdhui() <= "2027-01-15" ? '<p class="chapo"><strong>🎉 Bonne et heureuse année 2027 ! Santé, bonheur et réussite à toutes et à tous.</strong></p>' : ""}</div>
       <h2>Ma classe</h2><div class="grille">${actives.join("")}</div>
       ${anciennes.length ? `<details><summary>Archives : MBA Administration et Gestion (formation terminée)</summary><div class="grille">${anciennes.join("")}</div></details>` : ""}
       <h2>En direct</h2><div class="direct">

@@ -2,25 +2,49 @@
   "slug": "mba-gp",
   "program_name": "MBA Gestion de Projets",
   "program_short": "MBA GP",
-  "week_label": "28 décembre 2026 → 3 janvier 2027",
-  "week_file_label": "28_decembre-3_janvier_2027",
-  "updated_label": "24 décembre 2026",
+  "week_label": "4 → 9 janvier 2027",
+  "week_file_label": "semaine_04_09_janv_2027_mba-gp",
+  "updated_label": "30 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-24T16:51:16Z",
-  "week_message": "Une séance au programme cette semaine : Capitalisation, gestion et dissémination des connaissances mardi 29 décembre (18h00–20h00 GMT). Le test de positionnement et les quiz 1 à 3 de ce module ferment le même jour à 23h59. Le cours Transformation and Design Thinking ouvre le vendredi 1er janvier.",
+  "published_at": "2026-12-30T21:00:00Z",
+  "week_message": "🎉 Bonne et heureuse année 2027 ! 3 séances cette semaine, à partir du mardi 5 janvier.",
   "sessions": [
     {
-      "id": "w23-s1",
-      "date": "2026-12-29",
-      "title": "Capitalisation, gestion et dissémination des connaissances",
+      "id": "w24-s1",
+      "date": "2027-01-05",
+      "title": "Évaluation d’impact",
       "type": "Cours",
-      "teacher": "M. JILDAS NOUMONZOUNDE",
+      "teacher": "Dr Baffa KEITA",
       "start": "18:00",
       "end": "20:00",
       "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1008",
-      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=39627",
-      "notes": ""
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1007",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13975"
+    },
+    {
+      "id": "w24-s2",
+      "date": "2027-01-06",
+      "title": "Suivi et évaluation des projets, programmes et portefeuille",
+      "type": "Cours",
+      "teacher": "M. Koba BAMIDELE",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1006",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=13958",
+      "notes": "Date à confirmer."
+    },
+    {
+      "id": "w24-s3",
+      "date": "2027-01-08",
+      "title": "Gestion des parties prenantes de projets, programmes et portefeuille",
+      "type": "Cours",
+      "teacher": "M. Clovis TOUGMA",
+      "start": "18:00",
+      "end": "20:00",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1713",
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=32519"
     }
   ],
   "upcoming_week_label": "",
@@ -30,23 +54,28 @@
   "upcoming_sessions": [],
   "information_blocks": [
     {
-      "kicker": "Note d’information",
-      "title": "Suivi-évaluation — Séance du 22 décembre reportée",
-      "text": "La séance de Suivi et évaluation des projets, programmes et portefeuille avec M. Koba Bamidele, initialement envisagée le mardi 22 décembre 2026, est reportée à une date ultérieure."
+      "title": "🎉✨ Bonne et heureuse année 2027 !",
+      "text": "En ce début d’année, toute l’équipe CESAG ONLINE vous présente ses meilleurs vœux : santé, bonheur et réussite, pour vous et pour vos proches. Que 2027 soit l’année de vos plus belles réalisations.",
+      "kicker": "Vœux"
     },
     {
-      "kicker": "Ressource académique",
-      "title": "Travail de Fin de Formation (TFF)",
-      "text": "Consultez les procédures, guides vidéos et formulaires officiels (enregistrement du thème, charte de non-plagiat, convention d’encadrement).",
-      "link": "../documents-tff/",
-      "link_label": "Consulter les documents TFF →"
+      "title": "📝 Semaine d’examens en préparation",
+      "text": "Une semaine d’examens se prépare la semaine du 11 janvier. Préparez-vous dès maintenant ; le programme vous sera communiqué.",
+      "kicker": "Examens"
     },
     {
-      "kicker": "Plateforme partenaire",
-      "title": "Parcours FutureLearn & Bilinguisme",
-      "text": "Poursuivez régulièrement vos modules d’anglais et vos cours certifiants sur FutureLearn en parallèle de vos enseignements sur Moodle.",
-      "link": "../futurelearn/",
-      "link_label": "Accéder à l’espace FutureLearn →"
+      "title": "Travail de fin de formation (TFF)",
+      "text": "La date limite de dépôt des mémoires est fixée au lundi 4 janvier 2027.",
+      "link": "https://oscarkakpo-create.github.io/votre-planning-cesag-online/documents-tff/",
+      "link_label": "Documents TFF →",
+      "kicker": "Important"
+    },
+    {
+      "title": "FutureLearn",
+      "text": "L’échéance prévue en décembre est passée : accélérez vos parcours et commencez à transmettre vos certificats (deux au minimum), selon les modalités communiquées sur Moodle.",
+      "link": "https://oscarkakpo-create.github.io/votre-planning-cesag-online/futurelearn/",
+      "link_label": "Espace FutureLearn →",
+      "kicker": "Important"
     }
   ]
 }
